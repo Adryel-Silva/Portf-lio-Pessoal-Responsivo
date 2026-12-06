@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b09;
+    color: #d6c6a3;
+    font-family: Georgia, serif;
+}
+
+.intro {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    overflow: hidden;
+    animation: appear 1.5s ease;
+}
+
+.classified {
+    border: 2px solid #a52b27;
+    color: #a52b27;
+    padding: 8px 20px;
+    transform: rotate(-8deg);
+    font-weight: bold;
+    letter-spacing: 4px;
+    animation: stamp 0.7s 0.5s both;
+}
+
+.logo {
+    width: 100px;
+    opacity: 0;
+    animation: fadeIn 1.5s 1s forwards;
+}
+
+h1 {
+    letter-spacing: 8px;
+    font-size: 2rem;
+    opacity: 0;
+    animation: fadeIn 1.5s 1.5s forwards;
+}
+
+p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #8c8c80;
+}
+
+.loader {
+    width: 220px;
+    height: 2px;
+    background: #292d29;
+}
+
+.progress {
+    height: 100%;
+    width: 0;
+    background: #b9a477;
+    animation: loading 3s 1s forwards;
+}
+
+.percentage {
+    font-size: 12px;
+}
+
+@keyframes loading {
+    to { width: 100%; }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes stamp {
+    from {
+        opacity: 0;
+        transform: scale(2) rotate(-8deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(-8deg);
+    }
+}
+
+@keyframes appear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
