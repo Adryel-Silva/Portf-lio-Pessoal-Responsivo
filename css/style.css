@@ -1013,8 +1013,14 @@ footer hr {
     .footer-nome h1{
         font-size: 16px;
     }
+    .logos-footer{
+        font-size: 24px;
+    }
     .materias-baixo{
         display: none;
+    }
+    .missao h2{
+        font-size: 16px;
     }
         .intelligence {
         padding: 45px 4%;
