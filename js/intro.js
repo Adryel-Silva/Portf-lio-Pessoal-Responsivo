@@ -18,7 +18,7 @@ const interval = setInterval(() => {
         document.querySelector(".intro").style.opacity = "0";
 
         setTimeout(() => {
-            window.location.href = "index.html";
+            window.location.href = "home.html";
         }, 800);
     }
 
